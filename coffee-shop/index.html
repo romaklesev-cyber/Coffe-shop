@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Зерно — кофейня и обжарка</title>
+<meta name="description" content="Кофейня «Зерно»: свежеобжаренный кофе, выпечка каждое утро и уютный зал. Меню, часы работы и адрес.">
+<meta name="theme-color" content="#e4ebe2">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Зерно — кофейня и обжарка">
+<meta property="og:description" content="Свежий кофе, домашняя выпечка и тёплая атмосфера.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2317382b'/%3E%3Cellipse cx='16' cy='16' rx='6' ry='9' fill='%23f2c230' transform='rotate(25 16 16)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Rubik:wght@600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Зерно","servesCuisine":"Кофе, выпечка","priceRange":"₸₸","telephone":"+7 700 000 00 00","address":{"@type":"PostalAddress","streetAddress":"ул. Примерная, 12","addressCountry":"KZ"},"openingHours":["Mo-Fr 08:00-21:00","Sa-Su 09:00-22:00"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Нужно ли бронировать стол?","acceptedAnswer":{"@type":"Answer","text":"В будни стол обычно находится сразу, по выходным с 10 до 14 часов лучше забронировать."}},
+{"@type":"Question","name":"Есть ли доставка?","acceptedAnswer":{"@type":"Answer","text":"Доставку напитков мы не делаем. Зерно и выпечку можно забрать на кассе."}}]}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Зерно, на главную">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="7" ry="11" fill="#f2c230" transform="rotate(25 16 16)"/><path d="M12 7c6 5-2 13 5 18" stroke="#17382b" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>Зерно
+    </a>
+    <nav aria-label="Основное меню">
+      <a href="#menu">Меню</a><a href="#about">О нас</a><a href="#beans">Зерно</a><a href="#faq">Вопросы</a><a href="#visit">Адрес</a>
+      <a class="go" href="#book">Забронировать</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <h1>Кофе, который<span>пахнет утром</span></h1>
+        <p>Обжариваем зерно сами, печём круассаны с шести утра и варим кофе так, как любим пить его сами.</p>
+        <div class="status" id="status" role="status"><i class="dot"></i><span id="stext">Проверяем часы работы</span></div>
+        <div class="cta">
+          <a class="btn gold" href="#menu">Открыть меню</a>
+          <a class="btn" href="#visit">Как нас найти</a>
+        </div>
+      </div>
+      <svg class="cup" viewBox="0 0 400 380" role="img" aria-label="Чашка горячего кофе с паром">
+        <g class="steam" fill="none" stroke="#f2c230" stroke-width="9" stroke-linecap="round">
+          <path d="M150 150c-26-30 26-50 0-86"/><path d="M200 150c-26-30 26-50 0-86"/><path d="M250 150c-26-30 26-50 0-86"/>
+        </g>
+        <path d="M70 180h250v70c0 62-50 110-125 110S70 312 70 250z" fill="#f4f7f2"/>
+        <path d="M320 205h26c30 0 30 70-6 70h-26" fill="none" stroke="#f4f7f2" stroke-width="20" stroke-linecap="round"/>
+        <ellipse cx="195" cy="182" rx="125" ry="20" fill="#7a4a2b"/>
+        <path d="M150 182c20 12 60 12 90 0-24 8-66 8-90 0z" fill="#f2c230"/>
+        <rect x="30" y="360" width="330" height="14" rx="7" fill="#f2c230"/>
+      </svg>
+    </div>
+  </div>
+
+  <section id="menu" aria-labelledby="m-h">
+    <div class="wrap">
+      <h2 id="m-h">Что мы варим и печём</h2>
+      <p class="lead">Молоко можно заменить на овсяное или миндальное без доплаты.</p>
+      <div class="tabs" role="tablist" aria-label="Разделы меню">
+        <button class="tab" role="tab" id="t0" aria-controls="p0" aria-selected="true">Кофе</button>
+        <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">Не кофе</button>
+        <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Выпечка</button>
+        <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Завтраки</button>
+      </div>
+      <ul class="menu" role="tabpanel" id="p0" aria-labelledby="t0">
+        <li><b>Эспрессо</b><span>700 ₸</span><small>Двойной, сладкий и плотный</small></li>
+        <li><b>Американо</b><span>900 ₸</span><small>Эспрессо с горячей водой</small></li>
+        <li><b>Капучино</b><span>1 300 ₸</span><small>Шёлковая пена и двойной эспрессо</small></li>
+        <li><b>Флэт уайт</b><span>1 400 ₸</span><small>Больше кофе, меньше молока</small></li>
+        <li><b>Воронка</b><span>1 600 ₸</span><small>Фильтр из зерна недели</small></li>
+        <li><b>Раф на халве</b><span>1 700 ₸</span><small>Сливки, ваниль и кусочек халвы</small></li>
+        <li><b>Латте</b><span>1 400 ₸</span><small>Мягкий, с большим количеством молока</small></li>
+        <li><b>Кортадо</b><span>1 100 ₸</span><small>Эспрессо и немного тёплого молока</small></li>
+        <li><b>Колд брю</b><span>1 500 ₸</span><small>Настаивается 14 часов, подаётся со льдом</small></li>
+      </ul>
+      <ul class="menu" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+        <li><b>Какао</b><span>1 200 ₸</span><small>На тёмном шоколаде с маршмеллоу</small></li>
+        <li><b>Матча-латте</b><span>1 500 ₸</span><small>Японская матча и молоко на выбор</small></li>
+        <li><b>Чай облепиховый</b><span>1 100 ₸</span><small>С имбирём и мёдом</small></li>
+        <li><b>Лимонад дня</b><span>1 000 ₸</span><small>Сезонные ягоды и мята</small></li>
+      </ul>
+      <ul class="menu" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+        <li><b>Круассан</b><span>800 ₸</span><small>Сливочное масло, слоёный, тёплый</small></li>
+        <li><b>Синнабон</b><span>1 100 ₸</span><small>Корица и крем-чиз</small></li>
+        <li><b>Чизкейк</b><span>1 500 ₸</span><small>Нью-йоркский, с ягодным соусом</small></li>
+        <li><b>Банановый хлеб</b><span>900 ₸</span><small>Без сахара, с грецким орехом</small></li>
+      </ul>
+      <ul class="menu" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+        <li><b>Сырники</b><span>1 900 ₸</span><small>Три штуки со сметаной и ягодным вареньем</small></li>
+        <li><b>Овсянка на молоке</b><span>1 500 ₸</span><small>С бананом, орехами и мёдом</small></li>
+        <li><b>Тост с авокадо</b><span>2 400 ₸</span><small>Яйцо пашот и зерновой хлеб</small></li>
+        <li><b>Сэндвич с индейкой</b><span>2 300 ₸</span><small>Чиабатта, сыр, вяленые томаты</small></li>
+        <li><b>Завтрак «Зерно»</b><span>3 200 ₸</span><small>Яичница, тост, салат и кофе на выбор. Подаём до 12:00</small></li>
+      </ul>
+      <p class="note">Если у вас аллергия, скажите об этом бариста. Состав любого блюда мы расскажем подробно.</p>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="a-h">
+    <div class="wrap">
+      <div>
+        <h2 id="a-h">Маленькая обжарка в центре города</h2>
+        <p class="lead">Мы закупаем зелёное зерно у небольших ферм и обжариваем партиями по несколько килограммов. Так кофе в чашке всегда свежий, а вы знаете, откуда он приехал.</p>
+        <div class="facts">
+          <div><b>5 дней</b><span>от обжарки до вашей чашки</span></div>
+          <div><b>12</b><span>ферм-поставщиков</span></div>
+          <div><b>06:00</b><span>начинаем печь</span></div>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 300 380"><rect width="300" height="380" fill="#17382b"/><g fill="#f2c230"><ellipse cx="90" cy="100" rx="38" ry="58" transform="rotate(30 90 100)"/><ellipse cx="205" cy="190" rx="44" ry="66" transform="rotate(-25 205 190)"/><ellipse cx="100" cy="290" rx="38" ry="56" transform="rotate(15 100 290)"/></g><g stroke="#17382b" stroke-width="7" fill="none" stroke-linecap="round"><path d="M80 52c20 30-14 62 20 96"/><path d="M190 128c24 36-10 70 28 120"/><path d="M92 236c18 28-8 50 18 108"/></g></svg>
+        <svg viewBox="0 0 200 180"><rect width="200" height="180" fill="#f2c230"/><path d="M30 120c0-40 30-60 70-60s70 20 70 60c-30-14-110-14-140 0z" fill="#d98a3d"/><path d="M60 80l10 36M100 68v50M140 80l-10 36" stroke="#a85f1c" stroke-width="6" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 200 180"><rect width="200" height="180" fill="#f4f7f2"/><path d="M60 40h80l-22 50v20h-36V90z" fill="#17382b"/><rect x="70" y="118" width="60" height="34" rx="6" fill="#7a4a2b"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="beans" aria-labelledby="b-h">
+    <div class="wrap">
+      <h2 id="b-h">Зерно, которое мы обжариваем сейчас</h2>
+      <p class="lead">Пачки по 250 г можно купить на кассе. Бариста помогут выбрать помол под вашу турку, воронку или кофемашину.</p>
+      <div class="beans">
+        <article><h3>Эфиопия, Гуджи</h3><p>Жасмин, персик и чёрный чай. Лёгкая кислинка, подходит для фильтра.</p>
+          <div class="roast" role="img" aria-label="Светлая обжарка"><i style="width:30%"></i></div><small>Светлая обжарка · 4 800 ₸</small></article>
+        <article><h3>Колумбия, Уила</h3><p>Карамель, красное яблоко и молочный шоколад. Универсальный вкус для любого способа.</p>
+          <div class="roast" role="img" aria-label="Средняя обжарка"><i style="width:55%"></i></div><small>Средняя обжарка · 4 200 ₸</small></article>
+        <article><h3>Бразилия, Серрадо</h3><p>Орех, какао и сухофрукты. Плотное тело, хорошо с молоком.</p>
+          <div class="roast" role="img" aria-label="Тёмная обжарка"><i style="width:80%"></i></div><small>Тёмная обжарка · 3 800 ₸</small></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="perks" aria-labelledby="p-h">
+    <div class="wrap">
+      <h2 id="p-h">Удобства для гостей</h2>
+      <ul class="perks">
+        <li><b>Wi-Fi и розетки</b>Есть у каждого стола, можно работать весь день.</li>
+        <li><b>С питомцами</b>Собаки приветствуются, для них всегда найдётся миска воды.</li>
+        <li><b>Зал для встреч</b>Отдельная комната на 8 человек, бронируется заранее.</li>
+        <li><b>Альтернативное молоко</b>Овсяное, миндальное и безлактозное без доплаты.</li>
+        <li><b>С собой</b>Эко-стаканы, свой термос даёт скидку 100 ₸.</li>
+        <li><b>Оплата</b>Карты, QR и наличные.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="r-h">
+    <div class="wrap">
+      <h2 id="r-h">Что говорят гости</h2>
+      <div class="reviews">
+        <blockquote><p>Лучший флэт уайт в районе. Прихожу сюда каждое утро перед работой.</p><footer>Мария, постоянный гость</footer></blockquote>
+        <blockquote><p>Круассаны тёплые, персонал приветливый. В зале спокойно, можно работать с ноутбуком.</p><footer>Данияр, фрилансер</footer></blockquote>
+        <blockquote><p>Купили зерно в подарок, и бариста подробно рассказали, как его заваривать.</p><footer>Ирина</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq" aria-labelledby="f-h">
+    <div class="wrap faq">
+      <h2 id="f-h">Частые вопросы</h2>
+      <div>
+        <details><summary>Нужно ли бронировать стол?</summary><p>В будни стол обычно находится сразу. По выходным с 10 до 14 часов лучше забронировать через форму ниже или по телефону.</p></details>
+        <details><summary>Есть ли доставка?</summary><p>Доставку напитков мы не делаем, чтобы они доезжали горячими и вкусными. Зерно и выпечку можно забрать на кассе.</p></details>
+        <details><summary>Можно ли прийти с детьми?</summary><p>Конечно. Для малышей есть детские стульчики, а в меню какао и сок.</p></details>
+        <details><summary>Проводите ли вы дегустации?</summary><p>Каждую первую субботу месяца в 12:00 проходит открытый каппинг. Участие бесплатное, нужно только записаться у бариста.</p></details>
+        <details><summary>Можно ли заказать кофе на мероприятие?</summary><p>Да, мы привозим кофе-станцию с бариста на корпоративы и частные праздники. Напишите нам на почту с датой и числом гостей.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="v-h">
+    <div class="wrap">
+      <div>
+        <h2 id="v-h">Заходите, мы рядом</h2>
+        <ul class="hours" id="hours" aria-label="Часы работы">
+          <li data-d="1,2,3,4,5"><span>Понедельник – пятница</span><span>08:00 – 21:00</span></li>
+          <li data-d="0,6"><span>Суббота – воскресенье</span><span>09:00 – 22:00</span></li>
+        </ul>
+        <address>ул. Примерная, 12<br>Телефон: <a href="tel:+77000000000">+7 700 000 00 00</a><br>Почта: <a href="mailto:hello@example.com">hello@example.com</a><br>Рядом остановка общественного транспорта и платная парковка.</address>
+      </div>
+      <form id="book" novalidate>
+        <h3>Забронировать стол</h3>
+        <label>Имя <input name="n" autocomplete="name" required></label>
+        <div class="row">
+          <label>Дата <input name="d" type="date" required></label>
+          <label>Время <input name="t" type="time" min="08:00" max="21:00" required></label>
+        </div>
+        <label>Гостей <select name="g"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+        <button class="btn gold" type="submit">Отправить заявку</button>
+        <p id="msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="y">2026</span> Кофейня «Зерно»</span><span>Кофе лучше пить в хорошей компании</span></div></footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
